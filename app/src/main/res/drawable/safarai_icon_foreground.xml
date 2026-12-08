@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- compass ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M32,54 A22,22 0 1,1 76,54 A22,22 0 1,1 32,54 Z" />
+    <!-- compass needle, tilted 45 degrees -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="45">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,36 L59.5,54 L48.5,54 Z" />
+        <path
+            android:fillColor="#B2DFDB"
+            android:pathData="M48.5,54 L59.5,54 L54,72 Z" />
+    </group>
+    <!-- centre dot -->
+    <path
+        android:fillColor="#2E7D6E"
+        android:pathData="M54,51.5 A2.5,2.5 0 1,1 54,56.5 A2.5,2.5 0 1,1 54,51.5 Z" />
+</vector>

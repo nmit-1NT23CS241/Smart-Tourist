@@ -19,6 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SmartTourism"
+rootProject.name = "SafarAI"
 include(":app")
- 
