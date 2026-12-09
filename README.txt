@@ -9,7 +9,7 @@ BEFORE YOU OPEN IT (2 files only you have)
 2. safarai_logo.png  (optional)
    Copy it from your old project's  app\src\main\res\drawable\
    into this project's              app\src\main\res\drawable\
-   Without it, the Welcome screen shows a compass instead.
+   Without it, the Welcome screen shows a compass instead..
 
 OPEN AND RUN
 1. Android Studio > File > Open > choose this "SmartTourism" folder > OK.
@@ -42,7 +42,7 @@ WHAT IS WHERE  (app/src/main/java/com/smarttourism/)
 
 SERVER
   The recommendations (RL model + datasets) run on https://smart-tourist-8hwp.onrender.com
-  That Python code is not part of this Android project.
+  That Python code is not part of this Android project..
 
 NOTE
   The Groq API key lives in local.properties as  GROQ_API_KEY=gsk_...
