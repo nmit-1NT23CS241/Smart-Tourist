@@ -47,4 +47,4 @@ SERVER
 NOTE
   The Groq API key lives in local.properties as  GROQ_API_KEY=gsk_...
   local.properties is git-ignored, so the key never goes to GitHub. After cloning,
-  add that line yourself (new keys: https://console.groq.com/keys).
+  add that line yourself (new keys: https://console.groq.com/keys)..
